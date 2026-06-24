@@ -1,0 +1,14 @@
+# 백업/임시
+*.bak
+*.tmp
+/tmp/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 에디터
+.vscode/
+.idea/
